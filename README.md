@@ -1,5 +1,6 @@
 # 🧪 Telegram Sticker Alchemy
 
+[![Release](https://img.shields.io/github/v/release/shui1iao/Telegram-Sticker-Alchemy?color=2563eb)](https://github.com/shui1iao/Telegram-Sticker-Alchemy/releases/latest)
 [![Docker Image](https://img.shields.io/badge/ghcr.io-telegram--sticker--alchemy-blue?logo=docker)](https://github.com/shui1iao/Telegram-Sticker-Alchemy/pkgs/container/telegram-sticker-alchemy)
 [![Build](https://github.com/shui1iao/Telegram-Sticker-Alchemy/actions/workflows/docker-ghcr.yml/badge.svg)](https://github.com/shui1iao/Telegram-Sticker-Alchemy/actions/workflows/docker-ghcr.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
